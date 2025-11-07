@@ -1,0 +1,41 @@
+# Operating System files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Editor files
+.vscode/
+.idea/
+*.tmp
+*.bak
+
+# Build files (if any)
+dist/
+build/
+*.pdf
+*.epub
+*.mobi
+
+# Temporary files
+*.log
+*.cache
+
+# Node modules (if any)
+node_modules/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# LaTeX files (if converting to PDF)
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
